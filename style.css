@@ -1,0 +1,434 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: white;
+  font-family: "Inter", sans-serif;
+}
+
+/*HEADER*/
+.header_container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1030px;
+  margin: 0 auto;
+  padding: 0 20px;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.nav_menu {
+  display: flex;
+  justify-content: space-between; /* ⬅️ KÖZÉP */
+}
+
+.nav_menu ul {
+  display: flex;
+}
+
+.nav_menu li {
+  margin: 0 20px;
+  list-style-type: none;
+}
+
+.nav_menu a {
+  text-decoration: none;
+  color: rgb(129, 129, 129);
+}
+
+.hamburger {
+  align-items: center; /* középre vertikálisan */
+  justify-content: center; /* középre horizontálisan */
+  background: transparent;
+  display: none;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  outline: none;
+  position: relative; /* ha absolute pozíció kell a belső img-nek */
+  width: 40px; /* fix szélesség */
+  height: 40px; /* fix magasság */
+}
+
+.hamburger img {
+  display: block; /* eltünteti az alapértelmezett inline spacing-et */
+  position: absolute; /* egymásra helyezéshez */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* középre */
+}
+
+.hamburger:hover,
+.hamburger:focus,
+.hamburger:active {
+  background: transparent;
+  outline: none; /* eltünteti a kattintáskor megjelenő keretet */
+}
+
+.hamburger .icon-menu {
+  display: block;
+}
+
+.hamburger .icon-close {
+  display: none;
+}
+
+.hamburger.active .icon-menu {
+  display: none;
+}
+
+.hamburger.active .icon-close {
+  display: block;
+}
+
+.icon-close {
+  display: none;
+}
+
+/* ha a button aktív, hamburger eltűnik, X látszik */
+.hamburger.active .icon-menu {
+  display: none;
+}
+
+.hamburger.active .icon-close {
+  display: block;
+}
+
+.hamburger:focus,
+.hamburger:active {
+  background: transparent;
+  outline: none; /* kattintáskor se legyen fekete */
+}
+/*HEADER*/
+
+/*MAIN*/
+.main {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.img_container img {
+  max-width: 620px;
+  margin-bottom: 2rem;
+}
+
+.container_news {
+  max-width: 300px;
+  max-height: 460px;
+  background-color: #000019;
+  padding: 20px;
+}
+
+.container_news h2 {
+  color: rgb(245, 165, 73);
+  margin-bottom: 1rem;
+  margin-top: 0.6rem;
+}
+
+.container_news h3 {
+  color: rgb(255, 255, 255);
+  font-size: 16px;
+  margin-bottom: 1rem;
+}
+
+.container_news p {
+  color: rgb(255, 255, 255);
+  font-size: 12px;
+  margin-bottom: 0.6rem;
+  font-weight: 250;
+  line-height: 20px;
+}
+
+.container_news hr {
+  border: none;
+  height: 1px;
+  background-color: rgba(233, 254, 255, 0.521);
+  margin-top: 1.7rem;
+  margin-bottom: 1.7rem;
+}
+
+.main_section {
+  max-width: 600px;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  margin-bottom: 3rem;
+}
+
+.main_section h1 {
+  font-size: 3rem;
+  font-weight: 850;
+  max-width: 250px;
+}
+
+.main_section p {
+  max-width: 280px;
+  margin-bottom: 2rem;
+  line-height: 25px;
+  font-size: 12px;
+}
+
+button {
+  background-color: rgb(216, 105, 26);
+  width: 150px;
+  height: 40px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+}
+
+button:hover {
+  background-color: #000019;
+  color: #ffffff;
+  transition: all 0.3s ease-out;
+}
+
+/*MAIN*/
+
+/*MAIN_1*/
+
+.main_1 {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.main_1 h1 {
+  font-weight: 800;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.main_1 p {
+  max-width: 200px;
+  line-height: 20px;
+  font-size: 12px;
+}
+
+.main_1 h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.main_1 h1 {
+  color: rgb(216, 105, 26);
+}
+
+.main_1 img {
+  max-width: 100px;
+  max-height: 105px;
+}
+
+.img_1 {
+  display: flex;
+  gap: 20px;
+}
+
+.img_2 {
+  display: flex;
+  gap: 20px;
+}
+
+.img_3 {
+  display: flex;
+  gap: 20px;
+}
+
+.main_1_text {
+  width: 230px;
+}
+
+.main_2_text {
+  width: 230px;
+}
+
+.main_3_text {
+  width: 250px;
+}
+/*MAIN_1*/
+
+/* === TABLET ÉS MOBIL === */
+@media (max-width: 1024px) {
+  /* Hamburger ikon látszik */
+  .hamburger {
+    display: block;
+    z-index: 1100;
+  }
+
+  /* Nav menu rejtve alapból */
+  .nav_menu {
+    display: none;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 50%;
+    height: 100vh;
+    background-color: white;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    transition: right 0.3s ease;
+    z-index: 1000;
+  }
+
+  /* Nav menu aktív állapotban */
+  .nav_menu.active {
+    display: flex;
+    right: 0;
+  }
+
+  /* Lista függőlegesen */
+  .nav_menu ul {
+    flex-direction: column;
+    justify-content: center;
+    padding: 0;
+    margin: 0 20px;
+  }
+
+  .nav_menu li {
+    margin: 20px 0;
+  }
+
+  .nav_menu a {
+    font-size: 16px;
+    color: rgb(129, 129, 129);
+  }
+
+  /* Hamburger ↔ X ikon váltás */
+  .hamburger.active .icon-menu {
+    display: none;
+  }
+
+  .hamburger.active .icon-close {
+    display: block;
+  }
+
+  /* MAIN és NEWS konténerek rugalmasak */
+  .main {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .main_section {
+    display: flex;
+    flex-direction: column; /* ⬅️ sorból oszlop */
+    gap: 20px; /* távolság a kép és a szöveg között */
+    max-width: 90%;
+    align-items: center; /* középre igazítás */
+  }
+
+  .img_container img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .container_news {
+    max-width: 90%;
+    max-height: none;
+  }
+
+  .main_1 {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .main_1_text,
+  .main_2_text,
+  .main_3_text {
+    width: 90%;
+    text-align: center;
+  }
+
+  .main_btn {
+    width: 100%; /* szülő teljes szélessége */
+    text-align: center; /* benne lévő inline/inline-block elemek középre */
+    margin-top: 1rem; /* kis távolság a szöveg alatt */
+  }
+
+  .main_btn button {
+    display: inline-block; /* biztosítja, hogy text-align: center működjön */
+  }
+}
+
+/* === KÜLÖN MOBIL FINOMÍTÁS === */
+@media (max-width: 768px) {
+  .nav_menu {
+    width: 40%; /* teljes szélesség mobilon */
+  }
+
+  .main_section h1 {
+    font-size: 2rem;
+  }
+
+  .container_news {
+    padding: 15px;
+  }
+
+  .main_1 img {
+    max-width: 80px;
+    max-height: 80px;
+  }
+
+  .main_section h1 {
+    font-size: 2rem; /* kisebb cím */
+    text-align: center;
+  }
+
+  .main_section p {
+    text-align: center; /* középre a szöveg */
+  }
+
+  .main_btn button {
+    margin: 0 auto; /* középre a gomb */
+  }
+}
+
+@media (max-width: 600px) {
+  .nav_menu {
+    display: none; /* alapból elrejtve */
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 50%;
+    height: 100vh;
+    background: white;
+    margin-top: 5.6rem;
+
+    flex-direction: column; /* ⬅️ függőleges irány */
+    justify-content: center; /* középre a listát */
+    align-items: flex-start; /* vízszintesen is középre */
+    transition: right 0.3s ease;
+  }
+
+  .nav_menu.active {
+    display: flex;
+    right: 0;
+  }
+
+  .nav_menu ul {
+    flex-direction: column; /* lista elemek egymás alá */
+    padding: 0;
+    margin: 0 20px;
+  }
+
+  .nav_menu li {
+    margin: 20px 0; /* függőleges távolság a linkek között */
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
